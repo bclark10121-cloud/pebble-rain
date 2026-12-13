@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pebble Rain</title><link rel="icon" href="icon.png">
+<meta name="description" content="Pebble Rain. Drop a pebble and bloom the pond. For Android and the browser.">
+<style>
+:root{--ink:#2b2340;--accent:#5b3f86;--warm:#b87d16;--card:#fffaf2;--line:rgba(0,0,0,.14);--btn-ink:#fff}
+*{box-sizing:border-box}html{background:#f6efe2}
+body{margin:0;min-height:100vh;background:linear-gradient(#2b2148 0%,#4a3466 12%,#7a4a6e 24%,#d98a8f 38%,#f3d9c6 50%,#f6efe2 62%);background-color:#f6efe2;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:18px 20px 60px}
+.back{font-size:14px;opacity:.85}.back a{color:inherit;text-decoration:none}.back a:hover{text-decoration:underline}
+header{text-align:center;margin-top:8px;color:#fbf3e4}.back{color:#fbf3e4}
+.icon{width:84px;height:84px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:block;margin:6px auto 0}
+@font-face{font-family:"GameTitle";src:url(title.woff2) format("woff2");font-display:swap}
+h1{font-family:"GameTitle",Georgia,"Times New Roman",serif;font-size:clamp(38px,8vw,62px);letter-spacing:2px;margin:12px 0 0;color:#fbf3e4;line-height:1.1;letter-spacing:1px;text-shadow:0 3px 0 #2a1f3d}
+.tag{letter-spacing:4px;text-transform:uppercase;font-size:12px;opacity:.85;margin:6px 0 4px}
+.hook{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--accent);margin:6px 0 0}
+.lead{font-size:18px;max-width:660px;margin:14px auto 22px;text-wrap:balance}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+a.btn{display:inline-block;padding:13px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:1px solid rgba(0,0,0,.2)}
+a.primary{background:var(--accent);color:var(--btn-ink)}a.ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+a.btn:focus-visible,.shots a:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.note{font-size:13px;opacity:.85;text-align:center}.note a{color:inherit}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0 8px}
+.shots img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:1px;color:var(--accent);font-size:24px;margin:34px 0 10px;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card b{color:var(--warm)}ol,ul{padding-left:20px;margin:6px 0}a{color:var(--warm)}
+footer{margin-top:44px;font-size:13px;opacity:.8;text-align:center}footer a{color:inherit}
+@media (max-width:560px){.shots{grid-template-columns:1fr}.cta a.btn{width:100%;text-align:center}}
+</style></head><body><main>
+<div class="back"><a href="https://bclark10121-cloud.github.io/">&larr; The Game Shelf</a></div>
+<header><img class="icon" src="icon.png" alt=""><h1>Pebble Rain</h1><div class="tag">Drop a pebble and bloom the pond</div>
+<p class="hook">Aim. Drop. Bloom.</p>
+<p class="lead">Aim a bamboo spout and drop a pebble into a lotus pond at dusk. It clicks down through floating stones, and every pink bud it touches bursts into bloom. Bloom every bud before your pebbles run out. Hit the last one and the whole pond blooms in slow motion.</p>
+<div class="cta"><a class="btn primary" href="play/">Play in your browser</a><a class="btn ghost" href="downloads/PebbleRain-v0.1.0.apk">Download for Android (APK)</a></div>
+<p class="note">Version 0.1.0. <a href="release-notes/v0.1.0.md">Release notes</a> &middot; <a href="https://github.com/bclark10121-cloud/pebble-rain/blob/main/BACKLOG.md">Backlog</a></p></header>
+<div class="shots"><a href="shot-1.jpg"><img src="shot-1.jpg" alt="The big bloom: every stone on the pond turns into a pink lotus as the last bud is hit." width="960" height="540"></a><a href="shot-2.jpg"><img src="shot-2.jpg" alt="The river pebble splits in two on the gold stone, with glowing stones and an open lotus behind it." width="960" height="540"></a><a href="shot-3.jpg"><img src="shot-3.jpg" alt="The first board, Stepping Stones: curved rows of cream stones and pink buds over a lotus pond at dusk, with the aim guide below the spout." width="960" height="540"></a></div>
+<h2>What kind of game is this?</h2>
+<div class="grid"><div class="card"><b>Every bounce is fair.</b> The aim guide shows the real path. A pebble always bounces the same way.</div><div class="card"><b>A calm pond.</b> Soft light, gentle sounds and no timer. Run out of pebbles and your blooms stay.</div><div class="card"><b>A big bloom.</b> The last bud brings slow motion. Every stone left turns into a lotus.</div><div class="card"><b>Five boards.</b> Stepping Stones, Two Rings, The Bridge, Drifting Log and Full Bloom. Each one opens the next.</div></div>
+<h2>Things to do</h2>
+<ul><li>Aim the bamboo spout and drop a pebble through the stones.</li><li>Bloom every pink lotus bud to clear the board.</li><li>Hit the gold stone to split your pebble in two.</li><li>Hit the stone where the dragonfly sits for bonus points.</li><li>Land on the drifting lily pad for a free pebble.</li><li>Watch your score climb x2, x3 and x5 as the pond blooms.</li><li>Pick Gentle, Normal or Tricky in Settings.</li><li>Earn ten achievements. Your boards save on your device, in five save slots.</li></ul>
+<h2>Controls</h2>
+<div class="grid"><div class="card"><b>Keyboard</b><br>A and D or the arrow keys turn the spout. Q and E turn it slowly for fine aim. Space or Enter drops. Or point with the mouse and click to drop. Esc opens the Menu.</div><div class="card"><b>Xbox controller</b><br>The left stick or D-pad turns the spout. LB and RB turn it slowly. A or RT drops. View or Menu opens the Menu. In menus A chooses and B goes back.</div><div class="card"><b>Touch</b><br>Drag anywhere on the pond to turn the spout, then tap Drop at the bottom right. Menu is at the top right. Turn your phone sideways for the biggest board.</div></div>
+<h2>Play with an Xbox controller</h2>
+<p>Any Xbox Wireless Controller with Bluetooth works. That is every Series X|S controller and the Xbox One controllers made since 2016. If the plastic around the Xbox button matches the face of the controller, it has Bluetooth. Other controllers that your phone or browser sees as a standard gamepad use the same buttons.</p>
+<div class="grid"><div class="card"><b>On Android</b><ol><li>Hold the Xbox button to turn the controller on.</li><li>Hold the small Pair button on top for 3 seconds, until the Xbox button flashes fast.</li><li>On your phone, open Settings, then Connected devices, then Pair new device.</li><li>Tap Xbox Wireless Controller. The Xbox button stays lit when it is connected.</li><li>Open Pebble Rain. The Drop button hides as soon as you use the controller.</li></ol></div><div class="card"><b>In your browser</b><ol><li>Connect the controller to your computer with a USB cable or Bluetooth.</li><li>Open Play in your browser. Chrome, Edge, Firefox and Safari all work.</li><li>Press any button once after the game loads, so the browser sees the controller.</li></ol></div><div class="card"><b>Menus</b><br>The D-pad or left stick moves between buttons. A chooses and B goes back. You can play the whole game with only the controller.</div></div>
+<h2>Install on Android</h2>
+<ol><li>Tap Download for Android on this page.</li><li>Open the file. Allow installs from your browser if your phone asks.</li><li>Tap Install, then Open.</li></ol>
+<p class="note">Android may show a Play Protect notice for apps from outside the Play Store. Version 0.1.0 installs over the last version and keeps your saves.</p>
+<h2>Feedback wanted</h2>
+<ul><li>How aiming and the bounces feel.</li><li>Whether a board feels too hard or too easy.</li><li>Anything that looks wrong, with a screenshot.</li><li>Your phone or browser.</li></ul>
+<footer>Pebble Rain. Early test build, so expect rough edges. Music: "Water Lily" and "Kalimba Relaxation Music" by Kevin MacLeod (incompetech.com), licensed CC BY 4.0, found through Patch.gg. Title font DynaPuff (SIL Open Font License). <a href="https://github.com/bclark10121-cloud/pebble-rain/blob/main/CREDITS.md">Credits</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="https://bclark10121-cloud.github.io/">More games on The Game Shelf</a></footer>
+</main><script src="/plays.js" defer></script></body></html>
