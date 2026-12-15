@@ -18,7 +18,9 @@ sound effects are made in code for this game. No personal names here (G1.11).
 ## Made for this game
 
 - Pictures: the painted pond backdrop (`art/backdrop.jpg`) and the app icon, made with Nano Banana (Google Gemini) for this game from its own approved reference art.
+- The Bamboo Grove backdrop (`art/backdrop_grove.jpg`): golden hour in the bamboo grove, painted with Nano Banana (Google Gemini) for this game from BC's pick. Our own.
 - Sound effects: stone and kalimba, made in code by `tools/make_sfx.py` (`audio/sfx/`).
+- The bamboo gate sounds (`audio/sfx/gate_open.wav`, `audio/sfx/gate_shut.wav`): a hollow bamboo tock with a low kalimba note, made in code by `tools/make_sfx.py`. Our own.
 
 ## Tools
 
