@@ -1,6 +1,6 @@
 # Pebble Rain: backlog
 
-Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
+Updated 2026-12-15 for the 0.3.0 release. BC decides the order.
 
 ## Done
 
@@ -8,10 +8,11 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 - The game folder from the twin-stick starter. Day one check passes.
 - 0.1.0 The Lotus Pond, released 2026-12-13. Five boards, the whole core loop, the look and the sound, built in three pieces (`P1_BRIEF.md`, `P2_BRIEF.md`, `P3_BRIEF.md`) plus the fresh review fixes (`R1_REVIEW_FIXES.md`).
 - 0.2.0 Bamboo Grove, released 2026-12-15 at 2:54 AM Central. Five grove boards with bamboo gates that swing when hit, the golden hour backdrop, two grove achievements and save version 2. Built in three pieces (`P4_BRIEF.md`, `P5_BRIEF.md`, `P6_BRIEF.md`) plus the review tests (`R2_REVIEW_FIXES.md`).
+- 0.3.0 Moon Garden, released 2026-12-15 at 11:10 AM Central. Five night boards with moon stones that light at the first touch and sink at the next, the full moon backdrop, a silver finale, the glow chime, two garden achievements and save version 3. Built in three pieces (`P7_BRIEF.md`, `P8_BRIEF.md`, `P9_BRIEF.md`) plus the review fixes (`R3_REVIEW_FIXES.md`).
 
 ## Now
 
-- 0.3.0 Moon Garden (idea 1), started 2026-12-15. Plan: `MOON_PLAN.md`. Waiting on BC's picks from the picks page: https://bclark10121-cloud.github.io/bc-decisions/2026-12-15-pebble-rain-moon-garden/
+- Nothing in progress. BC picks the next release from the lists below.
 
 ## Small fixes found in the 0.1.0 review (not built yet)
 
@@ -34,12 +35,20 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 - Nothing tests touch-drag scrolling of the Boards list in portrait.
 - The guide test sets a gate half-swung at aim time, but the swing always ends before the pebble arrives, so no case meets a gate already swinging at the drop. Cases where the pebble meets a gate it just flipped all match.
 
+## Small things found while building 0.3.0 (not built yet)
+
+- On grove and garden boards one or two pieces sit under the top left HUD text (Buds left). They still read, but the text covers part of them. The board maker could keep that corner clear.
+- The Boards list shows two columns at 16:9 and 4:3 (the lock text is too wide for three). A wider screen may get three. Nobody has seen it on a real wide screen yet.
+- The moon stone's sinking look (a second ring and a pulse) is subtler on a long stone than on a round one.
+
 ## Asked for by BC, not built yet
 
 ## Ideas to choose from (BC picks by number)
 
-1. Moon Garden: night boards where stones glow only after a pebble touches them. Picked by BC 2026-12-15, now 0.3.0.
+1. Moon Garden: night boards where stones glow only after a pebble touches them. Released in 0.3.0.
 2. Waterfall Steps: tall boards with a current that pushes the pebble sideways.
+3. Koi Pool: a slow koi swims under the stones. A pebble that lands on its back rides it a little way, like the lily pad but in the middle of the board.
+4. Daily Pond: one fresh board each day, made from the date, with its own best score.
 
 ## Later
 
@@ -60,3 +69,4 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 - 2026-12-13: the Bamboo Grove picks, all Recommended: gates swing when hit, the golden hour backdrop, the single pole gate, Kalimba Relaxation Music and the grove opens after Full Bloom.
 - 2026-12-14: "Release 0.2.0".
 - 2026-12-15: "1 Moon Garden". The third area is 0.3.0.
+- 2026-12-15: the Moon Garden picks, all Recommended: light, then sink, the full moon garden backdrop, silver moonlight, Kalimba Relaxation Music and the garden opens after Grove Bloom.
