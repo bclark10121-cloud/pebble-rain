@@ -8,7 +8,7 @@ Updated 2026-12-15 for the 0.3.0 release. BC decides the order.
 - The game folder from the twin-stick starter. Day one check passes.
 - 0.1.0 The Lotus Pond, released 2026-12-13. Five boards, the whole core loop, the look and the sound, built in three pieces (`P1_BRIEF.md`, `P2_BRIEF.md`, `P3_BRIEF.md`) plus the fresh review fixes (`R1_REVIEW_FIXES.md`).
 - 0.2.0 Bamboo Grove, released 2026-12-15 at 2:54 AM Central. Five grove boards with bamboo gates that swing when hit, the golden hour backdrop, two grove achievements and save version 2. Built in three pieces (`P4_BRIEF.md`, `P5_BRIEF.md`, `P6_BRIEF.md`) plus the review tests (`R2_REVIEW_FIXES.md`).
-- 0.3.0 Moon Garden, released 2026-12-15 at 11:10 AM Central. Five night boards with moon stones that light at the first touch and sink at the next, the full moon backdrop, a silver finale, the glow chime, two garden achievements and save version 3. Built in three pieces (`P7_BRIEF.md`, `P8_BRIEF.md`, `P9_BRIEF.md`) plus the review fixes (`R3_REVIEW_FIXES.md`).
+- 0.3.0 Moon Garden, released 2026-12-15 at 11:06 AM Central. Five night boards with moon stones that light at the first touch and sink at the next, the full moon backdrop, a silver finale, the glow chime, two garden achievements and save version 3. Built in three pieces (`P7_BRIEF.md`, `P8_BRIEF.md`, `P9_BRIEF.md`) plus the review fixes (`R3_REVIEW_FIXES.md`).
 
 ## Now
 
