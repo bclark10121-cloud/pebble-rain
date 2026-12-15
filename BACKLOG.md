@@ -11,7 +11,7 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 
 ## Now
 
-- Nothing in progress. BC picks the next release from the lists below.
+- 0.3.0 Moon Garden (idea 1), started 2026-12-15. Plan: `MOON_PLAN.md`. Waiting on BC's picks from the picks page: https://bclark10121-cloud.github.io/bc-decisions/2026-12-15-pebble-rain-moon-garden/
 
 ## Small fixes found in the 0.1.0 review (not built yet)
 
@@ -38,7 +38,7 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 
 ## Ideas to choose from (BC picks by number)
 
-1. Moon Garden: night boards where stones glow only after a pebble touches them.
+1. Moon Garden: night boards where stones glow only after a pebble touches them. Picked by BC 2026-12-15, now 0.3.0.
 2. Waterfall Steps: tall boards with a current that pushes the pebble sideways.
 
 ## Later
@@ -59,3 +59,4 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 - 2026-12-13: "Start Bamboo Grove". Taken as his yes that the first area feels right (G4.13). The grove is 0.2.0.
 - 2026-12-13: the Bamboo Grove picks, all Recommended: gates swing when hit, the golden hour backdrop, the single pole gate, Kalimba Relaxation Music and the grove opens after Full Bloom.
 - 2026-12-14: "Release 0.2.0".
+- 2026-12-15: "1 Moon Garden". The third area is 0.3.0.
