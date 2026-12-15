@@ -7,7 +7,7 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 - The name, the brief and the look and sound picks (2026-12-13).
 - The game folder from the twin-stick starter. Day one check passes.
 - 0.1.0 The Lotus Pond, released 2026-12-13. Five boards, the whole core loop, the look and the sound, built in three pieces (`P1_BRIEF.md`, `P2_BRIEF.md`, `P3_BRIEF.md`) plus the fresh review fixes (`R1_REVIEW_FIXES.md`).
-- 0.2.0 Bamboo Grove, released 2026-12-14. Five grove boards with bamboo gates that swing when hit, the golden hour backdrop, two grove achievements and save version 2. Built in three pieces (`P4_BRIEF.md`, `P5_BRIEF.md`, `P6_BRIEF.md`) plus the review tests (`R2_REVIEW_FIXES.md`).
+- 0.2.0 Bamboo Grove, released 2026-12-15 at 2:54 AM Central. Five grove boards with bamboo gates that swing when hit, the golden hour backdrop, two grove achievements and save version 2. Built in three pieces (`P4_BRIEF.md`, `P5_BRIEF.md`, `P6_BRIEF.md`) plus the review tests (`R2_REVIEW_FIXES.md`).
 
 ## Now
 
@@ -58,3 +58,4 @@ Updated 2026-12-14 for the 0.2.0 release. BC decides the order.
 - 2026-12-13: title font DynaPuff and the Recommended picks for the rest of the look and sound page. Later the same day his full picks changed one: the River pebble instead of the Moonstone.
 - 2026-12-13: "Start Bamboo Grove". Taken as his yes that the first area feels right (G4.13). The grove is 0.2.0.
 - 2026-12-13: the Bamboo Grove picks, all Recommended: gates swing when hit, the golden hour backdrop, the single pole gate, Kalimba Relaxation Music and the grove opens after Full Bloom.
+- 2026-12-14: "Release 0.2.0".
