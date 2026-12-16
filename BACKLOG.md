@@ -1,6 +1,6 @@
 # Pebble Rain: backlog
 
-Updated 2026-12-16 for the 0.3.1 release. BC decides the order.
+Updated 2026-12-16 for the 0.4.0 release. BC decides the order.
 
 ## Done
 
@@ -10,10 +10,11 @@ Updated 2026-12-16 for the 0.3.1 release. BC decides the order.
 - 0.2.0 Bamboo Grove, released 2026-12-15 at 2:54 AM Central. Five grove boards with bamboo gates that swing when hit, the golden hour backdrop, two grove achievements and save version 2. Built in three pieces (`P4_BRIEF.md`, `P5_BRIEF.md`, `P6_BRIEF.md`) plus the review tests (`R2_REVIEW_FIXES.md`).
 - 0.3.0 Moon Garden, released 2026-12-15 at 11:06 AM Central. Five night boards with moon stones that light at the first touch and sink at the next, the full moon backdrop, a silver finale, the glow chime, two garden achievements and save version 3. Built in three pieces (`P7_BRIEF.md`, `P8_BRIEF.md`, `P9_BRIEF.md`) plus the review fixes (`R3_REVIEW_FIXES.md`).
 - 0.3.1 small fixes, released 2026-12-16 at 8:53 AM Central. Calmer gates (a 0.6 second rest after each swing), a clear top left corner on 8 boards, a clearer sinking ring on long moon stones, a bamboo pipe and a one time turn sideways hint in portrait, menu hover that differs from focus and Pond Cleared for pond boards only. Kit 1.31.0. Built in two pieces (`F1_BRIEF.md`, `F2_BRIEF.md`) plus the review fixes (`R4_REVIEW_FIXES.md`).
+- 0.4.0 Waterfall Steps, released 2026-12-16 at 2:05 PM Central. Five morning boards with swirling eddies that curve the pebble round them (strength 10000, water drag 9), the morning falls backdrop, flowing ribbon eddies with still arrows under Reduce motion, a peach finale, the eddy swirl sound, two achievements and the area after Midnight Bloom. Save version stays 3. Kit 1.32.0. Built in three pieces (`P10_BRIEF.md`, `P11_BRIEF.md`, `P12_BRIEF.md`) plus a drag follow-up on P10. Plan: `WATERFALL_PLAN.md`.
 
 ## Now
 
-- Nothing. BC picks the next release.
+- Nothing in progress. Next is BC's pick from the ideas below, the notes or the kit Credits screen.
 
 ## Small fixes found in the 0.1.0 review (not built yet)
 
@@ -42,6 +43,15 @@ Updated 2026-12-16 for the 0.3.1 release. BC decides the order.
 - On a 16:9 phone with a side camera cutout in landscape, the HUD moves right but the board does not, so a moved piece can sit a little under the HUD. Phones wider than 16:9 move the board clear.
 - Board 14 (Moon Gate) got a little harder: once gates settle, its last bud needs a narrow aim.
 
+## Notes from the 0.4.0 review (not built yet)
+
+- `scripts/board_view.gd` header comment says falls boards keep the pond's gold finale light. The code uses peach (`FALLS_FINALE_LIGHT`).
+- The eddy swirl sound has no limit per drop. A split pebble on a three eddy board can overlap a few. Worth a listen on a phone.
+- Two bend buds gain fewer than 8 extra aims from their eddy: Falling Steps' middle one and Swirl Gate's right one. A stricter layout could make the bend matter more.
+- Cascade Bloom has 56 pieces, not about 65, and reuses Swirl Gate's two gate pens.
+- The headless board check ends with "resources still in use at exit". It comes from `check_shell` in `tests/board_check.gd`, which frees `main.tscn` without stopping its music and sound players. Not a game leak.
+- Two Swirls has the longest test drop, 10 seconds (cap 16).
+
 ## Kit pieces not taken yet
 
 - The kit Credits screen (kit 1.30.0): a Credits row in Settings, filled from `CREDITS.md`, with the privacy page link.
@@ -51,7 +61,7 @@ Updated 2026-12-16 for the 0.3.1 release. BC decides the order.
 ## Ideas to choose from (BC picks by number)
 
 1. Moon Garden: night boards where stones glow only after a pebble touches them. Released in 0.3.0.
-2. Waterfall Steps: tall boards with a current that pushes the pebble sideways.
+2. Waterfall Steps: boards with a current that pushes the pebble. Released in 0.4.0 with swirling eddies.
 3. Koi Pool: a slow koi swims under the stones. A pebble that lands on its back rides it a little way, like the lily pad but in the middle of the board.
 4. Daily Pond: one fresh board each day, made from the date, with its own best score.
 
@@ -77,3 +87,6 @@ Updated 2026-12-16 for the 0.3.1 release. BC decides the order.
 - 2026-12-15: the Moon Garden picks, all Recommended: light, then sink, the full moon garden backdrop, silver moonlight, Kalimba Relaxation Music and the garden opens after Grove Bloom.
 - 2026-12-15: "Yes, release it" for 0.3.0, then "Small fixes first" for the next release.
 - 2026-12-16: "Release it" for 0.3.1.
+- 2026-12-16: "2 Waterfall Steps". The fourth area is 0.4.0.
+- 2026-12-16: the Waterfall Steps picks: swirling eddies (not the Recommended steady streams), same size board with the steps drawn in, morning falls, flowing ribbons, Kalimba Relaxation Music and it opens after Midnight Bloom.
+- 2026-12-16: "Release it" for 0.4.0.
