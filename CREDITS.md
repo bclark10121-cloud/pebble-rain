@@ -25,6 +25,7 @@ sound effects are made in code for this game. No personal names here (G1.11).
 - The moon stone glow sound (`audio/sfx/glow.wav`): a soft high glassy chime with a light shimmer, made in code by `tools/make_sfx.py`. Our own.
 - The Waterfall Steps backdrop (`art/backdrop_falls.jpg`): a wide gentle waterfall stepping down mossy ledges into a calm pond in soft morning light, painted with Nano Banana (Google Gemini) for this game from BC's pick, then made readable by `tools/make_falls_backdrop.py`. Our own.
 - The eddy sound (`audio/sfx/eddy.wav`): a soft swirl of water with a faint low kalimba note, made in code by `tools/make_sfx.py`. Our own.
+- The tall backdrops for upright phones (`art/backdrop_tall.jpg`, `art/backdrop_grove_tall.jpg`, `art/backdrop_garden_tall.jpg`, `art/backdrop_falls_tall.jpg`): the four areas painted upright with Nano Banana (Google Gemini) for this game from the approved wide backdrops, then made readable by `tools/make_tall_backdrops.py`. Our own.
 
 ## Tools
 
